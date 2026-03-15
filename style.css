@@ -1,0 +1,49 @@
+		*{
+ margin : 0;
+ padding: 0;
+ box-sizing: border-box;
+}
+
+body{
+	margin: 50px;
+	margin-left: 200px;
+	background-color: floralwhite;
+	margin-top: 100px;
+	font-family: monospace;
+}
+h1{
+	color: pink;
+	font-sixe: 12pt;
+	border: 1px navy solid;
+	display: inline;
+	padding: 2px;
+
+}
+
+p{
+	margin-bottom: 20px;
+}
+p, ul, ol {
+	margin-top: 10px;
+}
+a{
+	color: mintcream;
+}
+a:visited{
+	color:red;
+}
+
+img:hover {
+	color: black;
+	opacity: 50%;
+	width: 300px;
+}
+
+img{
+	width: 200px;
+	border: yellow 2px dotted;
+}
+
+@media screen and (max-width: 704px) {
+    
+}
