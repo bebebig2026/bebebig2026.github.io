@@ -4,46 +4,80 @@
  box-sizing: border-box;
 }
 
-body{
-	margin: 50px;
-	margin-left: 200px;
-	background-color: floralwhite;
-	margin-top: 100px;
+
+body {
+	width : 50%;
+	text-align: center;
+	word-break: keep-all;
+	margin: auto;
+	background-color: lightyellow;
 	font-family: monospace;
+	margin-top: 100px;
+	padding: 50px;
+	margin-bottom: 100px;
 }
+
 h1{
-	color: pink;
-	font-sixe: 12pt;
-	border: 1px navy solid;
-	display: inline;
-	padding: 2px;
-
+	background-color: #ccc;
+	display: inline-block;
+	padding: 5px 10px;
+	margin-bottom: 10px;
 }
 
-p{
-	margin-bottom: 20px;
-}
-p, ul, ol {
-	margin-top: 10px;
-}
-a{
-	color: mintcream;
-}
-a:visited{
-	color:red;
-}
-
-img:hover {
-	color: black;
-	opacity: 50%;
+p {
+	line-height : 15pt;
 	width: 300px;
+    text-align: left;
+    margin: 0 auto;
+    margin-top: 50px;
 }
 
-img{
+/*img {
+	margin-top: 10px;
 	width: 200px;
-	border: yellow 2px dotted;
+
 }
 
-@media screen and (max-width: 704px) {
+figcaption {
+	font-size: 9pt;
+	margin-bottom: 15px;
+}*/
+
+
+a {
+	color: pink;
+}
+
+.img-wrap {
+	position: relative;
+	width: 200px;
+	margin: 0 auto;
+}
+
+.img-wrap img{
+	width: 100%;
+}
+
+.drawing {
+	position: absolute;
+	width: 100%;
+	opacity: 0;
+	transition: 0.3s;
+	left: 0;
+	top: 50px;
+}
+
+.img-wrap:hover .drawing {
+	opacity: 1;
+}
+
+@media only screen and (max-width: 600px) {
+
+	body {
+		background-color: blue;
+	}
+	img{
+		display: none;
+	}
     
 }

@@ -1,0 +1,31 @@
+		*{
+ margin : 0;
+ padding: 0;
+ box-sizing: border-box;
+}
+
+body {
+	margin-top: 100px;
+}
+table {
+	width: 500px;
+	border: 1px solid red;
+	border-collapse: collapse;
+	margin: auto;
+
+}
+
+td,tr {
+	border: 1px solid red;
+}
+
+.sky {
+	background-color: mintcream;
+}
+.wide {
+	width: 300px;
+}
+
+@media screen and (max-width: 704px) {
+    
+}
